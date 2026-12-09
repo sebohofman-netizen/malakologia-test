@@ -691,6 +691,120 @@ footer {
 }
 
 
+/* ========================= */
+/* PRZYCISKI ROZWIJANIA TEKSTU */
+/* ========================= */
+
+.welcome-toggle,
+.news-toggle {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 5px 12px;
+    background: #f7fafd;
+    border: 1px solid #d7e2ee;
+    border-left: 4px solid #3a6ea5;
+    border-radius: 6px;
+    color: #1c2a38;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.welcome-toggle:hover,
+.news-toggle:hover {
+    background: #eef4fa;
+    transform: translateX(3px);
+    box-shadow: 0 3px 8px rgba(10,25,50,0.08);
+    text-decoration: none;
+}
+
+/* ========================= */
+/* FACEBOOK – LINKI POD MENU */
+/* ========================= */
+
+.social-links {
+    margin-top: 28px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255,255,255,0.18);
+}
+
+.social-links h3 {
+    color: #cfddee;
+    font-size: 13px;
+    font-weight: 500;
+    margin: 0 0 14px;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 6px;
+    text-decoration: none;
+    color: #e6edf5;
+    transition: all 0.2s ease;
+}
+
+.social-link:hover {
+    background: rgba(255,255,255,0.13);
+    transform: translateX(3px);
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+/* Logo profilu */
+
+.social-logo {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+    border-radius: 6px;
+    background: #ffffff;
+    padding: 3px;
+    flex-shrink: 0;
+    box-sizing: border-box;
+}
+
+/* Nazwa profilu */
+
+.social-name {
+    font-size: 12px;
+    line-height: 1.4;
+    font-weight: 500;
+}
+
+.social-name small {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 11px;
+    color: #a6bdd5;
+    margin-top: 4px;
+}
+
+/* Mała ikonka Facebooka */
+
+.fb-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 14px;
+    height: 14px;
+    background: #1877f2;
+    border-radius: 3px;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
     </style>
 </head>
 <body>
@@ -752,15 +866,60 @@ footer {
     <li><a href="index.html" class="active">Strona startowa</a></li>
     <li><a href="stowarzyszenie.html">Stowarzyszenie</a></li>
     <li><a href="krajowe-seminaria-malakologiczne.html">Krajowe Seminaria Malakologiczne</a></li>
-    <li><a href="publikacje.html">Publikacje</a></li>
+    <li><a href="popularyzacja.html">Popularyzacja nauki</a></li>
+    <li><a href="folia-malacologica.html">Folia Malacologica</a></li>
+    <li><a href="publikacje.html">Literatura malakologiczna</a></li>
     <li><a href="projekty.html">Projekty</a></li>
+    <li><a href="mieczaki-polski.html">Mięczaki Polski</a></li>
     <li><a href="galeria.html">Galeria</a></li>
     <li><a href="linki.html">Linki</a></li>
-    <li><a href="klucz-do-oznaczania.html">Klucz do oznaczania</a></li>
-    <li><a href="mieczaki-polski.html">Mięczaki Polski</a></li>
 </ul>
 
-    </nav>
+<!-- FACEBOOK -->
+
+<div class="social-links">
+
+    <h3>Znajdź nas na Facebooku</h3>
+
+    <a class="social-link"
+       href="https://www.facebook.com/profile.php?id=61564634862861"
+       target="_blank" rel="noopener">
+
+        <img src="grafika/fb-logo1.png"
+             alt="Logo Malakologia"
+             class="social-logo">
+
+        <span class="social-name">
+            Malakologia
+            <small>
+                <span class="fb-icon" aria-hidden="true">f</span>
+                Facebook
+            </small>
+        </span>
+
+    </a>
+
+    <a class="social-link"
+       href="https://www.facebook.com/COST4Naiads"
+       target="_blank" rel="noopener">
+
+        <img src="grafika/fb-logo2.png"
+             alt="Logo Freshwater mussels Europe"
+             class="social-logo">
+
+        <span class="social-name">
+            Freshwater mussels Europe
+            <small>
+                <span class="fb-icon" aria-hidden="true">f</span>
+                Facebook
+            </small>
+        </span>
+
+    </a>
+
+</div>
+
+</nav>
 
 
     <main>
@@ -977,6 +1136,16 @@ Dziękujemy organizatorom za świetną atmosferę, inspirujące dyskusje i przes
 
 
 
+
+
+
+
+
+
+        <!-- ukryte newsy -->
+        <div class="news-hidden">
+
+
         <div class="news-item">
 		    <div class="news-content">
 		        <div class="news-text">
@@ -1083,10 +1252,12 @@ Dziękujemy organizatorom za świetną atmosferę, inspirujące dyskusje i przes
 
 
 
+
+
 		    </div>
 		</div>
-        <!-- ukryte newsy -->
-        <div class="news-hidden">
+
+
 
 
         <div class="news-item">
@@ -1123,6 +1294,9 @@ Dziękujemy organizatorom za świetną atmosferę, inspirujące dyskusje i przes
          title="Robert A. D. Cameron"
          class="clickable-image">
 </div>
+
+
+
 		    </div>
 		</div>
 
@@ -1166,41 +1340,7 @@ Dziękujemy organizatorom za świetną atmosferę, inspirujące dyskusje i przes
 </section>
 
 
-<section class="sections">
-            <a class="section-box" href="stowarzyszenie.html">
-                <img src="grafika/stowarzyszenie.jpg" alt="Stowarzyszenie Malakologów Polskich – działalność naukowa i organizacyjna">
 
-            </a>
-            <a class="section-box" href="krajowe-seminaria-malakologiczne.html">
-                <img src="grafika/seminaria-krajowe.jpg" alt="Stowarzyszenie Malakologów Polskich - Krajowe Seminaria Malakologiczne">
-
-            </a>
-            <a class="section-box" href="publikacje.html">
-                <img src="grafika/publikacje.jpg" alt="Publikacje naukowe Stowarzyszenia Malakologów Polskich">
-
-            </a>
-            <a class="section-box" href="projekty.html">
-			    <img src="grafika/projekty.jpg" alt="Projekty naukowe Stowarzyszenia Malakologów Polskich – badania nad mięczakami">
-
-            </a>
-            <a class="section-box" href="galeria.html">
-                <img src="grafika/galeria.jpg" alt="Galeria zdjęć mięczaków – ślimaki i małże">
-
-            </a>
-            <a class="section-box" href="linki.html">
-                <img src="grafika/linki.jpg" alt="Zasoby internetowe o malakologii – strony naukowe o mięczakach">
-
-            </a>
-            <a class="section-box" href="klucz-do-oznaczania.html">
-                <img src="grafika/klucz-do-oznaczania.jpg" alt="Klucz do oznaczania mięczaków – identyfikacja gatunków">
-
-            </a>
-            <a class="section-box" href="mieczaki-polski.html">
-                <img src="grafika/mieczaki-polski.jpg" alt="Mięczaki Polski – gatunki ślimaków i małży w Polsce">
-
-            </a>
-
-        </section>
 
 
 

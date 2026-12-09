@@ -506,6 +506,92 @@ footer {
 }
 
 
+
+/* ========================= */
+/* FACEBOOK – LINKI POD MENU */
+/* ========================= */
+
+.social-links {
+    margin-top: 28px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255,255,255,0.18);
+}
+
+.social-links h3 {
+    color: #cfddee;
+    font-size: 13px;
+    font-weight: 500;
+    margin: 0 0 14px;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 6px;
+    text-decoration: none;
+    color: #e6edf5;
+    transition: all 0.2s ease;
+}
+
+.social-link:hover {
+    background: rgba(255,255,255,0.13);
+    transform: translateX(3px);
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+/* Logo profilu */
+
+.social-logo {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+    border-radius: 6px;
+    background: #ffffff;
+    padding: 3px;
+    flex-shrink: 0;
+    box-sizing: border-box;
+}
+
+/* Nazwa profilu */
+
+.social-name {
+    font-size: 12px;
+    line-height: 1.4;
+    font-weight: 500;
+}
+
+.social-name small {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 11px;
+    color: #a6bdd5;
+    margin-top: 4px;
+}
+
+/* Mała ikonka Facebooka */
+
+.fb-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 14px;
+    height: 14px;
+    background: #1877f2;
+    border-radius: 3px;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+
     </style>
 </head>
 <body>
@@ -564,18 +650,63 @@ footer {
 
 <h2>Menu</h2>
 <ul>
-    <li><a href="index.html">Strona startowa</a></li>
+    <li><a href="index.html" >Strona startowa</a></li>
     <li><a href="stowarzyszenie.html">Stowarzyszenie</a></li>
     <li><a href="krajowe-seminaria-malakologiczne.html">Krajowe Seminaria Malakologiczne</a></li>
-    <li><a href="publikacje.html">Publikacje</a></li>
+    <li><a href="popularyzacja.html">Popularyzacja nauki</a></li>
+    <li><a href="folia-malacologica.html">Folia Malacologica</a></li>
+    <li><a href="publikacje.html">Literatura malakologiczna</a></li>
     <li><a href="projekty.html">Projekty</a></li>
+    <li><a href="mieczaki-polski.html" class="active">Mięczaki Polski</a></li>
     <li><a href="galeria.html">Galeria</a></li>
     <li><a href="linki.html">Linki</a></li>
-    <li><a href="klucz-do-oznaczania.html">Klucz do oznaczania</a></li>
-    <li><a href="mieczaki-polski.html" class="active">Mięczaki Polski</a></li>
 </ul>
 
-    </nav>
+<!-- FACEBOOK -->
+
+<div class="social-links">
+
+    <h3>Znajdź nas na Facebooku</h3>
+
+    <a class="social-link"
+       href="https://www.facebook.com/profile.php?id=61564634862861"
+       target="_blank" rel="noopener">
+
+        <img src="grafika/fb-logo1.png"
+             alt="Logo Malakologia"
+             class="social-logo">
+
+        <span class="social-name">
+            Malakologia
+            <small>
+                <span class="fb-icon" aria-hidden="true">f</span>
+                Facebook
+            </small>
+        </span>
+
+    </a>
+
+    <a class="social-link"
+       href="https://www.facebook.com/COST4Naiads"
+       target="_blank" rel="noopener">
+
+        <img src="grafika/fb-logo2.png"
+             alt="Logo Freshwater mussels Europe"
+             class="social-logo">
+
+        <span class="social-name">
+            Freshwater mussels Europe
+            <small>
+                <span class="fb-icon" aria-hidden="true">f</span>
+                Facebook
+            </small>
+        </span>
+
+    </a>
+
+</div>
+
+</nav>
 
 
     <main>
@@ -600,7 +731,7 @@ footer {
         </p>
 
         <p>
-            <a href="https://www.inaturalist.org/observations?place_id=7800&amp;taxon_id=47115"
+            <a href="https://www.inaturalist.org/observations?place_id=7800&subview=map&taxon_id=47115"
                target="_blank"
                rel="noopener noreferrer">
                 Zobacz obserwacje mięczaków z Polski

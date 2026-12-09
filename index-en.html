@@ -686,6 +686,120 @@ footer {
 
 }
 
+/* ========================= */
+/* PRZYCISKI ROZWIJANIA TEKSTU */
+/* ========================= */
+
+.welcome-toggle,
+.news-toggle {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 5px 12px;
+    background: #f7fafd;
+    border: 1px solid #d7e2ee;
+    border-left: 4px solid #3a6ea5;
+    border-radius: 6px;
+    color: #1c2a38;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.welcome-toggle:hover,
+.news-toggle:hover {
+    background: #eef4fa;
+    transform: translateX(3px);
+    box-shadow: 0 3px 8px rgba(10,25,50,0.08);
+    text-decoration: none;
+}
+
+/* ========================= */
+/* FACEBOOK – LINKI POD MENU */
+/* ========================= */
+
+.social-links {
+    margin-top: 28px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255,255,255,0.18);
+}
+
+.social-links h3 {
+    color: #cfddee;
+    font-size: 13px;
+    font-weight: 500;
+    margin: 0 0 14px;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 6px;
+    text-decoration: none;
+    color: #e6edf5;
+    transition: all 0.2s ease;
+}
+
+.social-link:hover {
+    background: rgba(255,255,255,0.13);
+    transform: translateX(3px);
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+/* Logo profilu */
+
+.social-logo {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+    border-radius: 6px;
+    background: #ffffff;
+    padding: 3px;
+    flex-shrink: 0;
+    box-sizing: border-box;
+}
+
+/* Nazwa profilu */
+
+.social-name {
+    font-size: 12px;
+    line-height: 1.4;
+    font-weight: 500;
+}
+
+.social-name small {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 11px;
+    color: #a6bdd5;
+    margin-top: 4px;
+}
+
+/* Mała ikonka Facebooka */
+
+.fb-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 14px;
+    height: 14px;
+    background: #1877f2;
+    border-radius: 3px;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
     </style>
 </head>
 <body>
@@ -745,15 +859,60 @@ footer {
     <li><a href="index-en.html" class="active">Home</a></li>
     <li><a href="association.html">Association</a></li>
     <li><a href="national-malacological-seminars.html">National Malacological Seminars</a></li>
-    <li><a href="publications.html">Publications</a></li>
+    <li><a href="popularisation.html">Science Popularisation</a></li>
+    <li><a href="folia-malacologica.html">Folia Malacologica</a></li>
+    <li><a href="publications.html">Malacological Literature</a></li>
     <li><a href="projects.html">Projects</a></li>
-    <li><a href="gallery.html">Gallery</a></li>
-    <li><a href="links.html">Links</a></li>
-    <li><a href="identification-key.html">Identification Key</a></li>
     <li><a href="molluscs-of-poland.html">Molluscs of Poland</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="linki.html">Linki</a></li>
 </ul>
 
-    </nav>
+<!-- FACEBOOK -->
+
+<div class="social-links">
+
+    <h3>Find us on Facebook</h3>
+
+    <a class="social-link"
+       href="https://www.facebook.com/profile.php?id=61564634862861"
+       target="_blank" rel="noopener">
+
+        <img src="grafika/fb-logo1.png"
+             alt="Logo Malakologia"
+             class="social-logo">
+
+        <span class="social-name">
+            Malakologia
+            <small>
+                <span class="fb-icon" aria-hidden="true">f</span>
+                Facebook
+            </small>
+        </span>
+
+    </a>
+
+    <a class="social-link"
+       href="https://www.facebook.com/COST4Naiads"
+       target="_blank" rel="noopener">
+
+        <img src="grafika/fb-logo2.png"
+             alt="Logo Freshwater mussels Europe"
+             class="social-logo">
+
+        <span class="social-name">
+            Freshwater mussels Europe
+            <small>
+                <span class="fb-icon" aria-hidden="true">f</span>
+                Facebook
+            </small>
+        </span>
+
+    </a>
+
+</div>
+
+</nav>
 
 
     <main>
@@ -799,6 +958,268 @@ future generations of researchers.
     <div class="news-list">
 
         <!-- widoczne newsy -->
+
+
+<div class="news-item">
+    <div class="news-content" style="flex-direction: column;">
+        <div class="news-text">
+            <div class="news-date">November 2026</div>
+            <h3>Public defence of the PhD thesis of <strong>Daniel Szarmach</strong>, MSc,
+            a member of the Association of Polish Malacologists.</h3>
+
+            <p style="margin-bottom: 10px;">
+            On 6 November 2026, the public defence of the PhD thesis of <strong>Daniel Szarmach</strong>, MSc,
+            a member of the Association of Polish Malacologists, took place at the Faculty of Biological
+            and Veterinary Sciences of Nicolaus Copernicus University in Toruń.
+            </p>
+
+            <p style="margin-bottom: 10px;">
+            Daniel prepared his doctoral thesis entitled <strong>“Invasions of bivalves of the
+            <i>Corbicula</i> complex as a component of global changes affecting native bivalve
+            populations in Europe”</strong> under the supervision of Prof. Małgorzata
+            Poznańska-Kakareko (Nicolaus Copernicus University).
+            </p>
+
+            <p style="margin-bottom: 10px;">
+            The reviewers were:
+            </p>
+
+            <p style="margin-bottom: 10px;">
+            Prof. Piotr Dawidowicz (University of Warsaw)<br>
+            Prof. Tomasz Mieczan (University of Life Sciences in Lublin)<br>
+            Prof. Małgorzata Ożgo (Kazimierz Wielki University in Bydgoszcz)
+            </p>
+
+            <p style="margin-bottom: 10px;">
+            All reviewers recommended that the thesis be awarded a distinction.
+            </p>
+
+            <p style="margin-bottom: 10px;">
+            Congratulations, Daniel!
+            </p>
+
+            <p style="margin-bottom: 10px;">
+            Abstract of the doctoral thesis
+            </p>
+
+            <p style="margin-bottom: 10px;">
+            Native European freshwater bivalves are particularly vulnerable to environmental
+            pressures, including habitat degradation, changes in hydrological regimes and invasive
+            species. Bivalves of the genus <i>Corbicula</i> are among the most widespread invasive
+            bivalves. They can reach high densities, compete with native bivalves for food and space,
+            and modify sediment structure through the presence of living individuals and the
+            accumulation of empty shells. Bivalves of the genus <i>Corbicula</i> may also be more
+            resistant to abiotic stressors.
+            </p>
+
+            <p style="margin-bottom: 10px;">
+            The main aim of this study was to determine how <i>Corbicula</i> invasions and
+            hydrological drought affect the functioning of native European freshwater bivalves.
+            Functioning was defined as a set of organismal responses to biotic and abiotic
+            pressures, including habitat selection, behaviour, survival, growth, physical condition,
+            glycogen levels measured in the foot, and oxidative stress parameters: lipid
+            peroxidation levels (TBARS) measured in the foot and hepatopancreas, and total oxidant
+            status (TOS) and total antioxidant status (TAS) measured in the hepatopancreas.
+            The study was conducted on native bivalves of the families Unionidae:
+            <i>Unio tumidus</i> and <i>Anodonta anatina</i>, and Sphaeriidae:
+            <i>Sphaerium rivicola</i>.
+            </p>
+
+            <p style="margin-bottom: 10px;">
+            The first study investigated the effects of living <i>Corbicula</i> individuals
+            and their shells on substrate selection and behaviour of unionid mussels.
+            The second study examined the long-term consequences of field exposure of
+            unionid mussels to the presence of <i>Corbicula</i>.
+            The third study compared the effects of hydrological drought on the survival
+            and behaviour of the native <i>S. rivicola</i> and invasive <i>Corbicula</i> bivalves.
+            </p>
+
+            <p style="margin-bottom: 10px;">
+            <i>Unio tumidus</i> and <i>A. anatina</i> avoided substrates modified by living
+            <i>Corbicula</i> individuals and their shells at densities of 1,400 shells m⁻²
+            and 1,400 individuals m⁻². On modified substrates, native mussels travelled
+            longer distances and burrowed less deeply than in the control treatment.
+            These results indicate that <i>Corbicula</i> bivalves may act as habitat-modifying
+            organisms, reducing the availability of suitable microhabitats for unionid mussels.
+            </p>
+
+            <p style="margin-bottom: 10px;">
+            The presence of <i>Corbicula</i> under field conditions did not cause substantial
+            mortality in native unionid mussels. In <i>A. anatina</i>, high density reduced
+            shell length growth. Increases in shell width and wet mass were greater in treatments
+            containing <i>Corbicula</i> than in control treatments with the same overall density.
+            However, this effect was most likely associated with reduced intraspecific pressure
+            rather than a direct positive effect of invasive bivalves.
+            </p>
+
+            <p style="margin-bottom: 10px;">
+            In <i>A. anatina</i>, the presence of <i>Corbicula</i> and higher density increased
+            TBARS levels in the foot, whereas TOS and TBARS levels in the hepatopancreas were
+            lower in treatments containing <i>Corbicula</i> than in the control treatments.
+            In <i>U. tumidus</i>, no changes in growth or physical condition were observed,
+            while TBARS levels in the foot decreased at high density and following the addition
+            of <i>Corbicula</i> at a constant biomass of unionid mussels.
+            In the high-density treatment containing <i>Corbicula</i>, <i>U. tumidus</i>
+            also showed lower TAS levels and higher glycogen levels than in the other treatments.
+            These results indicate that the long-term effects of <i>Corbicula</i> on native
+            unionid mussels were mainly sublethal.
+            </p>
+
+            <p style="margin-bottom: 10px;">
+            All <i>Corbicula</i> individuals survived 15 days of exposure to air.
+            In <i>S. rivicola</i>, 90% mortality was reached after 7.9 days.
+            Individuals of <i>S. rivicola</i> actively moved towards more humid areas,
+            whereas <i>Corbicula</i> bivalves remained in place and burrowed deeper into the
+            substrate. This indicates that <i>S. rivicola</i> primarily adopted an escape
+            strategy, whereas <i>Corbicula</i> adopted a strategy of remaining in place
+            and waiting for conditions to improve.
+            </p>
+
+            <p style="margin-bottom: 10px;">
+            <i>Corbicula</i> bivalves may affect native freshwater bivalves at several levels.
+            Firstly, they modify the physical structure of the substrate, thereby reducing
+            the availability of suitable microhabitats and altering the behaviour of unionid
+            mussels. Secondly, their presence may induce sublethal responses.
+            Thirdly, the greater resistance of <i>Corbicula</i> to substrate desiccation
+            may give them an advantage over more sensitive native species.
+            </p>
+
+        </div>
+
+        <div class="news-image" style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; align-items: center; width: 100%;">
+
+            <img src="grafika/szarmach01.jpg"
+                 alt="Photographs from Daniel Szarmach's PhD thesis defence"
+                 title="Photographs from Daniel Szarmach's PhD thesis defence"
+                 class="clickable-image">
+
+            <img src="grafika/szarmach02.jpg"
+                 alt="Photographs from Daniel Szarmach's PhD thesis defence"
+                 title="Photographs from Daniel Szarmach's PhD thesis defence"
+                 class="clickable-image">
+
+            <img src="grafika/szarmach03.jpg"
+                 alt="Photographs from Daniel Szarmach's PhD thesis defence"
+                 title="Photographs from Daniel Szarmach's PhD thesis defence"
+                 class="clickable-image">
+
+        </div>
+    </div>
+</div>
+
+
+
+<div class="news-item">
+    <div class="news-content">
+        <div class="news-text">
+            <div class="news-date">November 2026</div>
+            <h3>Lecture</h3>
+
+            <p style="margin-bottom: 10px;">
+            On 18 November 2026, Dr Anna Lipińska gave a lecture entitled
+            <strong>“Explore, understand, predict – from field studies of
+            <i>Vertigo moulinsiana</i> to population modelling”.</strong>
+            </p>
+
+        </div>
+
+        <div class="news-image">
+            <img src="grafika/lipinska01.jpg"
+                 alt="Lecture announcement poster"
+                 title="Lecture announcement poster"
+                 class="clickable-image">
+        </div>
+    </div>
+</div>
+
+
+
+<div class="news-item">
+    <div class="news-content" style="flex-direction: column;">
+        <div class="news-text">
+            <div class="news-date">November 2026</div>
+            <h3>Molluscan Forum - The Malacological Society of London</h3>
+
+            <p style="margin-bottom: 10px;">
+            On 11 November, another meeting of molluscan researchers took place at the
+            Natural History Museum in London, organised by The Malacological Society
+            of London and the Museum.
+            </p>
+
+            <p style="margin-bottom: 10px;">
+            The programme included 25 oral presentations and a poster session, with a total
+            of 32 abstracts covering topics such as ecology, genetics, shell morphology,
+            parasitology, palaeoenvironments and museum collection management.
+            As every year, the event was characterised by an open and informal atmosphere,
+            encouraging the exchange of experience and the development of international
+            collaborations. The Polish group presented three oral presentations and three
+            posters during the Forum.
+            </p>
+
+            <p style="margin-bottom: 10px;">
+            We would like to thank the organisers for the wonderful atmosphere, inspiring
+            discussions and opportunities to socialise (including the evening gathering
+            after the official part of the meeting)!
+            </p>
+
+        </div>
+
+        <div class="news-image" style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; align-items: center; width: 100%;">
+
+            <img src="grafika/londyn01.jpg"
+                 alt="Photographs of Molluscan Forum participants"
+                 title="Photographs of Molluscan Forum participants"
+                 class="clickable-image">
+
+            <img src="grafika/londyn02.jpg"
+                 alt="Photographs of Molluscan Forum participants"
+                 title="Photographs of Molluscan Forum participants"
+                 class="clickable-image">
+
+            <img src="grafika/londyn03.jpg"
+                 alt="Photographs of Molluscan Forum participants"
+                 title="Photographs of Molluscan Forum participants"
+                 class="clickable-image">
+
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+        <!-- ukryte newsy -->
+        <div class="news-hidden">
+
+
+
+
+
+
+
+<div class="news-item">
+    <div class="news-content">
+        <div class="news-text">
+            <div class="news-date">September 2026</div>
+            <h3>3rd European Freshwater Mollusk Conservation Society Symposium (FMCS), Bragança, Portugal</h3>
+
+            <p style="margin-bottom: 10px;">
+            The third FMCS symposium took place from 7 to 10 September, with members of our Association presenting their research.
+            Congratulations!
+            </p>
+
+        </div>
+        <div class="news-image">
+            <img src="grafika/Braganca.jpg"
+                 alt="Symposium participants"
+                 title="Symposium participants"
+                 class="clickable-image">
+        </div>
+    </div>
+</div>
+
 
         <div class="news-item">
 		    <div class="news-content">
@@ -884,8 +1305,6 @@ author of the blog Moje Mollusca – <strong>Jarosław Maćkiewicz</strong>.</p>
 
 
 
-        <!-- ukryte newsy -->
-        <div class="news-hidden">
 
 
 		<div class="news-item">
@@ -974,41 +1393,7 @@ especially for editing the journal Folia Malacologica.</p>
 </section>
 
 
-<section class="sections">
-            <a class="section-box" href="association.html">
-                <img src="grafika/association.jpg" alt="The Association of Polish Malacologists – scientific and organizational activities">
 
-            </a>
-           <a class="section-box" href="national-malacological-seminars.html">
-                <img src="grafika/malacological-seminars.jpg" alt="The Association of Polish Malacologists – National Malacological Seminars">
-
-            </a>
-            <a class="section-box" href="publications.html">
-                <img src="grafika/publications.jpg" alt="Scientific publications of The Association of Polish Malacologists">
-
-            </a>
-            <a class="section-box" href="projects.html">
-			    <img src="grafika/projects.jpg" alt="Scientific projects of The Association of Polish Malacologists – research on molluscs">
-
-            </a>
-            <a class="section-box" href="gallery.html">
-                <img src="grafika/gallery.jpg" alt="Gallery of mollusc photographs – snails and bivalves">
-
-            </a>
-            <a class="section-box" href="links.html">
-                <img src="grafika/links.jpg" alt="Online resources on malacology – scientific websites about molluscs">
-
-            </a>
-            <a class="section-box" href="identification-key.html">
-                <img src="grafika/identification-key.jpg" alt="Identification key for molluscs – species identification">
-
-            </a>
-            <a class="section-box" href="molluscs-of-poland.html">
-                <img src="grafika/molluscs-of-poland.jpg" alt="Molluscs of Poland – species of snails and bivalves in Poland">
-
-            </a>
-
-        </section>
 
 
 

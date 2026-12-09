@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>The Association of Polish Malacologists - publications</title>
-    <meta name="description" content="Publications of Association of Polish Malacologists.">
+    <title>The Association of Polish Malacologists - Malacological Literature</title>
+    <meta name="description" content="Malacological Literature.">
     <meta name="robots" content="index, follow">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -14,8 +14,8 @@
     <link rel="alternate" hreflang="en" href="https://malakologia.org/publications.html">
 
     <!-- Open Graph (social media) -->
-    <meta property="og:title" content="The Association of Polish Malacologists - publications">
-    <meta property="og:description" content="Publications of Association of Polish Malacologists.">
+    <meta property="og:title" content="The Association of Polish Malacologists - Malacological Literature">
+    <meta property="og:description" content="Malacological Literature.">
     <meta property="og:url" content="https://malakologia.org/publications.html">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="en_US">
@@ -26,8 +26,8 @@
 
 <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="The Association of Polish Malacologists - publications">
-    <meta name="twitter:description" content="Publications of Association of Polish Malacologists.">
+    <meta name="twitter:title" content="The Association of Polish Malacologists - Malacological Literature">
+    <meta name="twitter:description" content="Malacological Literature.">
     <meta name="twitter:image" content="https://malakologia.org/og.jpg">
 
 <link rel="icon" type="image/png" href="favicon.png">
@@ -871,6 +871,90 @@ footer {
 }
 
 
+/* ========================= */
+/* FACEBOOK – LINKI POD MENU */
+/* ========================= */
+
+.social-links {
+    margin-top: 28px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255,255,255,0.18);
+}
+
+.social-links h3 {
+    color: #cfddee;
+    font-size: 13px;
+    font-weight: 500;
+    margin: 0 0 14px;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 6px;
+    text-decoration: none;
+    color: #e6edf5;
+    transition: all 0.2s ease;
+}
+
+.social-link:hover {
+    background: rgba(255,255,255,0.13);
+    transform: translateX(3px);
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+/* Logo profilu */
+
+.social-logo {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+    border-radius: 6px;
+    background: #ffffff;
+    padding: 3px;
+    flex-shrink: 0;
+    box-sizing: border-box;
+}
+
+/* Nazwa profilu */
+
+.social-name {
+    font-size: 12px;
+    line-height: 1.4;
+    font-weight: 500;
+}
+
+.social-name small {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 11px;
+    color: #a6bdd5;
+    margin-top: 4px;
+}
+
+/* Mała ikonka Facebooka */
+
+.fb-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 14px;
+    height: 14px;
+    background: #1877f2;
+    border-radius: 3px;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
     </style>
 </head>
 <body>
@@ -927,77 +1011,145 @@ footer {
 
 <h2>Menu</h2>
 <ul>
-    <li><a href="index-en.html">Home</a></li>
+    <li><a href="index-en.html" >Home</a></li>
     <li><a href="association.html">Association</a></li>
     <li><a href="national-malacological-seminars.html">National Malacological Seminars</a></li>
-    <li><a href="publications.html" class="active">Publications</a></li>
+    <li><a href="popularisation.html">Science Popularisation</a></li>
+    <li><a href="folia-malacologica.html">Folia Malacologica</a></li>
+    <li><a href="publications.html" class="active">Malacological Literature</a></li>
     <li><a href="projects.html">Projects</a></li>
-    <li><a href="gallery.html">Gallery</a></li>
-    <li><a href="links.html">Links</a></li>
-    <li><a href="identification-key.html">Identification Key</a></li>
     <li><a href="molluscs-of-poland.html">Molluscs of Poland</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="linki.html">Linki</a></li>
 </ul>
 
-    </nav>
+<!-- FACEBOOK -->
+
+<div class="social-links">
+
+    <h3>Find us on Facebook</h3>
+
+    <a class="social-link"
+       href="https://www.facebook.com/profile.php?id=61564634862861"
+       target="_blank" rel="noopener">
+
+        <img src="grafika/fb-logo1.png"
+             alt="Logo Malakologia"
+             class="social-logo">
+
+        <span class="social-name">
+            Malakologia
+            <small>
+                <span class="fb-icon" aria-hidden="true">f</span>
+                Facebook
+            </small>
+        </span>
+
+    </a>
+
+    <a class="social-link"
+       href="https://www.facebook.com/COST4Naiads"
+       target="_blank" rel="noopener">
+
+        <img src="grafika/fb-logo2.png"
+             alt="Logo Freshwater mussels Europe"
+             class="social-logo">
+
+        <span class="social-name">
+            Freshwater mussels Europe
+            <small>
+                <span class="fb-icon" aria-hidden="true">f</span>
+                Facebook
+            </small>
+        </span>
+
+    </a>
+
+</div>
+
+</nav>
 
 
     <main>
 
 <section class="welcome">
 
-<h1>Publications of the Association of Polish Malacologists</h1>
+<h1>Malacological Literature</h1>
 
 <p class="seo-note">
 
-This page contains information about the most important publications
-of the Association of Polish Malacologists.
+This page features a selection of the most interesting publications on molluscs.
 </p>
 
 </section>
 
 
-<div class="accordion">
+    <div class="accordion">
+
+         <button type="button" class="accordion-btn with-thumb">
+
+              <span>
+                  Welter-Schultes, F. 2012. European non-marine molluscs. A guide for species identiﬁcation.
+                  PlanetPoster Editions, Göttingen, Germany.
+              </span>
+
+              <img
+                  src="grafika/schultes.jpg"
+                  alt="Okładka książki European non-marine molluscs. A guide for species identiﬁcation."
+                  class="btn-thumb"
+                  onclick="openLightbox(this.src); event.stopPropagation();"
+              >
+
+        </button>
+
+        <div class="accordion-content">
+
+            <div class="content-box">
+
+                <img
+                    src="grafika/schultes.jpg"
+                    alt="Okładka książki European non-marine molluscs. A guide for species identiﬁcation."
+                    style="display:block; margin:0 auto; width:15%; border-radius:10px;"
+                    loading="lazy"
+                >
+
+            </div>
+
+        </div>
+
+<button type="button" class="accordion-btn with-thumb">
+
+            <span>
+                Wiktor A. 2004. Ślimaki lądowe Polski. Wydawnictwo Mantis, Olsztyn
+            </span>
+
+            <img
+                src="grafika/wiktor.jpg"
+                alt="Okładka książki Ślimaki lądowe Polski"
+                class="btn-thumb"
+                onclick="openLightbox(this.src); event.stopPropagation();"
+            >
+
+        </button>
+
+        <div class="accordion-content">
+
+            <div class="content-box">
+
+                <img
+                    src="grafika/wiktor.jpg"
+                    alt="Okładka książki Ślimaki lądowe Polski"
+                    style="display:block; margin:0 auto; width:150px; max-width:100%; border-radius:10px;"
+                    loading="lazy"
+                >
+
+            </div>
+
+        </div>
 
 
-<button class="accordion-btn with-thumb">
-    <span>Folia Malacologica</span>
-
-    <img src="grafika/foliamalacologica1.jpg"
-         alt="Folia Malacologica – view"
-         class="btn-thumb"
-         onclick="openLightbox(this.src); event.stopPropagation();">
-</button>
 
 
-    <div class="accordion-content">
-
-        <div class="content-box">
-
-<img src="grafika/foliamalacologica2.jpg" alt="Homepage of Folia Malacologica."
-     style="display:block; margin:0 auto; width:100%; border-radius:10px;">
-
-
-
-<p>The Association of Polish Malacologists is a publisher of <a href="https://www.foliamalacologica.com/" target="_blank">Folia Malacologica</a>, the only malacological
-journal in Poland. Original articles are published quarterly in English and are available on-line. The journal is scored by the Ministry of Education and Science (20 points). </p>
-<p>
-Folia Malacologica is covered by Web of Science in Emerging Sources Citation Index (ESCI), Biological Abstracts, BIOSIS Previews and Zoological Record. Folia Malacologica is also
-indexed by Scopus, DOAJ, AGRO, EBSCO and ICI Journals Master List (Index Copernicus).</p>
-<p>
-We encourage you to publish your research results in <a href="https://www.foliamalacologica.com/" target="_blank">Folia Malacologica</a>.</p>
-<p>
-
-The instructions for Authors can be found <a href="https://www.foliamalacologica.com/Author-Guidelines,1828.html" target="_blank">here</a>.
-</p>
-
-
-<img src="grafika/foliamalacologica.jpg" alt="Homepage of Folia Malacologica."
-     style="display:block; margin:0 auto; width:90%; border-radius:10px;">
-
-
-         </div>
-
-    </div>
 
 <button class="accordion-btn with-thumb">
     <span>Snailcourier</span>

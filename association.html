@@ -894,6 +894,191 @@ footer {
     font-size: 14px;
     font-weight: bold;
 }
+/* Ikona Instagrama */
+
+.instagram-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    border-radius: 6px;
+    color: #ffffff;
+    background: radial-gradient(
+        circle at 25% 95%,
+        #ffdc80 0%,
+        #fcaf45 18%,
+        #f77737 32%,
+        #e1306c 52%,
+        #c13584 70%,
+        #833ab4 88%,
+        #5851db 100%
+    );
+}
+
+.instagram-logo svg {
+    width: 24px;
+    height: 24px;
+    display: block;
+}
+
+/* ========================= */
+/* CZŁONKOWIE HONOROWI */
+/* ========================= */
+
+.honorary-member {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 18px 4px;
+}
+
+.honorary-text {
+    flex: 1;
+    min-width: 0;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #2c3e50;
+    text-align: left;
+}
+
+.honorary-text p {
+    margin: 0 0 12px;
+}
+
+.honorary-photo {
+    width: 200px;
+    max-width: 100%;
+    flex-shrink: 0;
+}
+
+.honorary-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid #d7e2ee;
+    box-sizing: border-box;
+    box-shadow: 0 3px 8px rgba(10,25,50,0.12);
+}
+
+/* Powiększanie zdjęć */
+
+.clickable-image {
+    cursor: zoom-in;
+    transition: transform 0.2s ease;
+}
+
+.clickable-image:hover {
+    transform: scale(1.03);
+}
+
+/* LIGHTBOX */
+
+#lightbox {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    background: rgba(0,0,0,0.85);
+    justify-content: center;
+    align-items: center;
+    cursor: zoom-out;
+}
+
+#lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(255,255,255,0.2);
+}
+
+/* Wersja mobilna */
+
+@media (max-width: 768px) {
+
+    .honorary-member {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .honorary-photo {
+        width: 220px;
+        align-self: center;
+    }
+
+}
+
+/* ========================= */
+/* OBITUARY */
+/* ========================= */
+
+.obituary .sub-btn {
+    background: #eef2f6;
+    border-left: 4px solid #667381;
+}
+
+.obituary .sub-btn:hover {
+    background: #e2e8ee;
+}
+
+.obituary-content {
+    padding: 16px 8px;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #2c3e50;
+}
+
+.obituary-content p {
+    margin: 0 0 12px;
+}
+
+/* Link do pliku PDF */
+
+.pdf-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 16px;
+    background: #f7fafd;
+    border: 1px solid #d7e2ee;
+    border-left: 4px solid #667381;
+    border-radius: 6px;
+    color: #1c2a38;
+    text-decoration: none;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+.pdf-link:hover {
+    background: #eef4fa;
+    transform: translateX(3px);
+    box-shadow: 0 3px 8px rgba(10,25,50,0.08);
+}
+
+.pdf-icon {
+    font-size: 26px;
+    color: #b54040;
+}
+
+.pdf-label {
+    display: flex;
+    flex-direction: column;
+    font-weight: 500;
+}
+
+.pdf-label small {
+    font-size: 11px;
+    font-weight: 400;
+    color: #5f7286;
+}
+
+.pdf-arrow {
+    margin-left: 12px;
+    color: #5f7286;
+}
 
     </style>
 </head>
@@ -961,14 +1146,14 @@ footer {
     <li><a href="projects.html">Projects</a></li>
     <li><a href="molluscs-of-poland.html">Molluscs of Poland</a></li>
     <li><a href="gallery.html">Gallery</a></li>
-    <li><a href="linki.html">Linki</a></li>
+    <li><a href="links.html">Links</a></li>
 </ul>
 
 <!-- FACEBOOK -->
 
 <div class="social-links">
 
-    <h3>Find us on Facebook</h3>
+    <h3>Find us on social media</h3>
 
     <a class="social-link"
        href="https://www.facebook.com/profile.php?id=61564634862861"
@@ -1005,7 +1190,35 @@ footer {
         </span>
 
     </a>
+ <!-- INSTAGRAM -->
 
+    <a class="social-link"
+       href="https://www.instagram.com/malakologia_pl"
+       target="_blank" rel="noopener">
+
+        <span class="instagram-logo" aria-hidden="true">
+            <svg viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="1.8"
+                 stroke-linecap="round"
+                 stroke-linejoin="round"
+                 focusable="false">
+
+                <rect x="3" y="3" width="18" height="18" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="1"
+                        fill="currentColor" stroke="none"/>
+
+            </svg>
+        </span>
+
+        <span class="social-name">
+            @malakologia_pl
+            <small>Instagram</small>
+        </span>
+
+    </a>
 </div>
 
 </nav>
@@ -2076,86 +2289,705 @@ statute. Select a section to view detailed information.
 </div>
 
 </div>
-
-
-
     </div>
 
 
 
-    <button class="accordion-btn">
-        🏅Członkowie honorowi
-    </button>
-    <div class="accordion-content">
-<div class="content-box">
+<button class="accordion-btn">
+    🏅 Honorary Members
+</button>
 
-<h2>Członkowie honorowi</h2>
+<div class="accordion-content">
+    <div class="content-box">
 
-  <div class="sub-accordion">
+
+        <div class="sub-accordion">
+
+
             <button class="sub-btn">
-                Pierwsza sekcja
+                Professor Ewa Stworzewicz, PhD, DSc, ISEZ PAS
             </button>
+
             <div class="sub-content">
-                <p>Treść pierwszej sekcji.</p>
+
+                <div class="honorary-member">
+
+                    <div class="honorary-text">
+
+                        <p>
+                        Professor Stworzewicz’s research interests include subfossil snails found in karst formations, calcareous tufa deposits,
+						    and lacustrine chalk. For many years, she was also a member of the editorial board of Folia Malacologica, contributing to the development of the journal and
+    strengthening its position within the scientific community.
+                        </p>
+
+                        <p>
+                        The ceremony took place among the palaeontological collections at the Nature Education Centre of the Jagiellonian
+    University. The laudation in honour of the recipient was prepared and delivered by Professor Witold Paweł Alexandrowicz.
+                        </p>
+
+                    </div>
+
+                    <div class="honorary-photo">
+
+                        <img src="photo/Ewa Stworzewicz.jpg"
+                             alt="Ewa Stworzewicz"
+                             title="Ewa Stworzewicz"
+                             class="clickable-image"
+                             loading="lazy"
+                             tabindex="0"
+                             role="button">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+
+            <button class="sub-btn">
+                Professor Robert A. D. Cameron
+            </button>
+
+            <div class="sub-content">
+
+                <div class="honorary-member">
+
+                    <div class="honorary-text">
+
+                        <p>
+                        During the 39th National Malacological Seminar, held in Krobia on 7–10 May 2025,
+						    <strong>Professor Robert A. D. Cameron</strong> was ceremonially awarded the title of Honorary Member of The Association of Polish Malacologists
+    in recognition of his outstanding achievements in world malacology, his contribution to the popularisation of the field, and his activities in support of the Society.
+                        </p>
+
+                        <p>
+                        The laudation in honour of the recipient was prepared and delivered by Professor Małgorzata Ożgo, PhD, DSc, UKW.
+						    Professor Robert Cameron received a commemorative plaque together with a diploma, as well as wishes and warm words of gratitude for his invaluable commitment,
+    especially for his irreplaceable work for the journal Folia Malacologica.
+                        </p>
+
+                    </div>
+
+                    <div class="honorary-photo">
+
+                        <img src="photo/cameron.jpg"
+                             alt="Robert A. D. Cameron"
+                             title="Kliknij, aby powiększyć zdjęcie"
+                             class="clickable-image"
+                             loading="lazy"
+                             tabindex="0"
+                             role="button">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <button class="sub-btn">
+                Prof. Andrzej Lesicki, Adam Mickiewicz University
+            </button>
+
+            <div class="sub-content">
+
+                <div class="honorary-member">
+
+                    <div class="honorary-text">
+
+                        <p>
+                            During the 38th National Malacological Seminar, held in Siedlce on 22–25 May 2024,
+                            <strong>Professor Andrzej Lesicki</strong> (Adam Mickiewicz University) was formally
+                            awarded Honorary Membership of the Association of Polish Malacologists in recognition
+                            of his achievements in the field of malacology, his contribution to its popularisation
+                            and his many years of service to the Association.
+                        </p>
+
+                        <p>
+                            The laudatory address, prepared by Professor Ewa Stworzewicz, was delivered by
+                            the President of the Association, Professor Marcin Szymanek. Professor Andrzej Lesicki
+                            received an engraved commemorative plaque and a diploma, along with warm wishes
+                            and heartfelt expressions of gratitude for his invaluable commitment and many years
+                            of service on the Board of the Association, particularly for his editorial work
+                            on the journal <em>Folia Malacologica</em>.
+                        </p>
+
+                    </div>
+
+                    <div class="honorary-photo">
+
+                        <img src="photo/Andrzej-Lesicki.jpg"
+                             alt="Andrzej Lesicki"
+                             title="Andrzej Lesicki"
+                             class="clickable-image"
+                             loading="lazy"
+                             tabindex="0"
+                             role="button">
+
+                    </div>
+
+                </div>
+
             </div>
 
             <button class="sub-btn">
-                Druga sekcja
+                Prof. Beata Pokryszko
             </button>
 
             <div class="sub-content">
-                <p>Treść drugiej sekcji.</p>
-			</div>
+
+                <div class="honorary-member">
+
+                    <div class="honorary-text">
+
+                        <p>
+                            During the 35th National Malacological Seminar, held in Szczecin on 15–17 May 2019,
+                            <strong>Professor Beata Pokryszko</strong> was awarded Honorary Membership of the
+                            Association of Polish Malacologists in recognition of her achievements in the field
+                            of malacology, her contribution to its popularisation and her many years of service
+                            to the Association.
+                        </p>
+
+                        <p>
+                            The laudatory address was delivered by Professor Andrzej Lesicki, while the President
+                            of the Association, Professor Elżbieta Żbikowska, presented Professor Pokryszko with
+                            an engraved commemorative plaque and a diploma. There was no end to the warm wishes
+                            and heartfelt expressions of gratitude and appreciation for Professor Beata Pokryszko's
+                            contributions to malacology and her invaluable commitment to the activities of
+                            the Association.
+                        </p>
+
+                    </div>
+
+                    <div class="honorary-photo">
+
+                        <img src="photo/Beata-Pokryszko.jpg"
+                             alt="Beata Pokryszko"
+                             title="Beata Pokryszko"
+                             class="clickable-image"
+                             loading="lazy"
+                             tabindex="0"
+                             role="button">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+
+
+
+
+
+
+        </div>
+
+    </div>
 </div>
 
 
 
 
-</div>
-</div>
 
 
 
 
 
-
-
-
-
-
-    <button class="accordion-btn">
+<button class="accordion-btn">
     <span style="filter: grayscale(100%) brightness(0);">🎗️</span>
-        Obituary
-    </button>
+    Obituaries
+</button>
 
-    <div class="accordion-content">
+<div class="accordion-content">
 
-<div class="content-box">
+    <div class="content-box">
 
-<h2>Obituary</h2>
-  <div class="sub-accordion">
+                <div class="sub-accordion obituary">
 
-            <button class="sub-btn">
-                Pierwsza sekcja
-            </button>
-            <div class="sub-content">
-                <p>Treść pierwszej sekcji.</p>
-            </div>
+<button class="sub-btn">
+    Stefan Witold Alexandrowicz
+    <span style="font-weight: 400; color: #667381;">
+        (1930–2024)
+    </span>
+</button>
 
-            <button class="sub-btn">
-                Druga sekcja
-            </button>
+<div class="sub-content">
+    <div class="obituary-content">
+        <p>
+            In memory of Stefan Witold Alexandrowicz.
+        </p>
+        <a class="pdf-link"
+           href="pdf/Stefan Witold Alexandrowicz 1930-2024.pdf"
+           target="_blank"
+           rel="noopener">
+            <span class="pdf-icon">📄</span>
+            <span class="pdf-label">
+                Read the obituary
+                <small>PDF document</small>
+            </span>
+            <span class="pdf-arrow">↗</span>
+        </a>
+    </div>
+</div>
 
-            <div class="sub-content">
-                <p>Treść drugiej sekcji.</p>
-			</div>
+
+<button class="sub-btn">
+    Arnold Drozdowski
+    <span style="font-weight: 400; color: #667381;">
+        (1924–2014)
+    </span>
+</button>
+
+<div class="sub-content">
+    <div class="obituary-content">
+        <p>
+            In memory of Arnold Drozdowski.
+        </p>
+        <a class="pdf-link"
+           href="pdf/Arnold Drozdowski 1924-2014.pdf"
+           target="_blank"
+           rel="noopener">
+            <span class="pdf-icon">📄</span>
+            <span class="pdf-label">
+                Read the obituary
+                <small>PDF document</small>
+            </span>
+            <span class="pdf-arrow">↗</span>
+        </a>
+    </div>
+</div>
+
+
+<button class="sub-btn">
+    Anna Dyduch-Falniowska
+    <span style="font-weight: 400; color: #667381;">
+        (1953–2002)
+    </span>
+</button>
+
+<div class="sub-content">
+    <div class="obituary-content">
+        <p>
+            In memory of Anna Dyduch-Falniowska.
+        </p>
+        <a class="pdf-link"
+           href="pdf/Anna Dyduch-Falniowska 1953-2002.pdf"
+           target="_blank"
+           rel="noopener">
+            <span class="pdf-icon">📄</span>
+            <span class="pdf-label">
+                Read the obituary
+                <small>PDF document</small>
+            </span>
+            <span class="pdf-arrow">↗</span>
+        </a>
+    </div>
+</div>
+
+
+<button class="sub-btn">
+    Mirosław Grużewski
+    <span style="font-weight: 400; color: #667381;">
+        (1964–2007)
+    </span>
+</button>
+
+<div class="sub-content">
+    <div class="obituary-content">
+        <p>
+            In memory of Mirosław Grużewski.
+        </p>
+        <a class="pdf-link"
+           href="pdf/Mirosław Grużewski 1964-2007.pdf"
+           target="_blank"
+           rel="noopener">
+            <span class="pdf-icon">📄</span>
+            <span class="pdf-label">
+                Read the obituary
+                <small>PDF document</small>
+            </span>
+            <span class="pdf-arrow">↗</span>
+        </a>
+    </div>
+</div>
+
+
+<button class="sub-btn">
+    Maria Jackiewicz
+    <span style="font-weight: 400; color: #667381;">
+        (1920–2018)
+    </span>
+</button>
+
+<div class="sub-content">
+    <div class="obituary-content">
+        <p>
+            In memory of Maria Jackiewicz.
+        </p>
+        <a class="pdf-link"
+           href="pdf/Maria Jackiewicz 1920-2018.pdf"
+           target="_blank"
+           rel="noopener">
+            <span class="pdf-icon">📄</span>
+            <span class="pdf-label">
+                Read the obituary
+                <small>PDF document</small>
+            </span>
+            <span class="pdf-arrow">↗</span>
+        </a>
+    </div>
+</div>
+
+
+<button class="sub-btn">
+    Jerzy Kaczmarek
+    <span style="font-weight: 400; color: #667381;">
+        (1940–2022)
+    </span>
+</button>
+
+<div class="sub-content">
+    <div class="obituary-content">
+        <p>
+            In memory of Jerzy Kaczmarek.
+        </p>
+        <a class="pdf-link"
+           href="pdf/Jerzy Kaczmarek 1940-2022.pdf"
+           target="_blank"
+           rel="noopener">
+            <span class="pdf-icon">📄</span>
+            <span class="pdf-label">
+                Read the obituary
+                <small>PDF document</small>
+            </span>
+            <span class="pdf-arrow">↗</span>
+        </a>
+    </div>
+</div>
+
+
+<button class="sub-btn">
+    Elżbieta Koralewska Batura
+    <span style="font-weight: 400; color: #667381;">
+        (1949–2008)
+    </span>
+</button>
+
+<div class="sub-content">
+    <div class="obituary-content">
+        <p>
+            In memory of Elżbieta Koralewska Batura.
+        </p>
+        <a class="pdf-link"
+           href="pdf/Elzbieta Koralewska Batura 1949-2008.pdf"
+           target="_blank"
+           rel="noopener">
+            <span class="pdf-icon">📄</span>
+            <span class="pdf-label">
+                Read the obituary
+                <small>PDF document</small>
+            </span>
+            <span class="pdf-arrow">↗</span>
+        </a>
+    </div>
+</div>
+
+
+<button class="sub-btn">
+    Andrzej Łysak
+    <span style="font-weight: 400; color: #667381;">
+        (1932–2015)
+    </span>
+</button>
+
+<div class="sub-content">
+    <div class="obituary-content">
+        <p>
+            In memory of Andrzej Łysak.
+        </p>
+        <a class="pdf-link"
+           href="pdf/Andrzej Łysak 1932-2015.pdf"
+           target="_blank"
+           rel="noopener">
+            <span class="pdf-icon">📄</span>
+            <span class="pdf-label">
+                Read the obituary
+                <small>PDF document</small>
+            </span>
+            <span class="pdf-arrow">↗</span>
+        </a>
+    </div>
+</div>
+
+
+<button class="sub-btn">
+    Stanisław Myzyk
+    <span style="font-weight: 400; color: #667381;">
+        (1956–2026)
+    </span>
+</button>
+
+<div class="sub-content">
+    <div class="obituary-content">
+        <p>
+            In memory of Stanisław Myzyk.
+        </p>
+        <a class="pdf-link"
+           href="pdf/Stanislaw Myzyk 1956-2026.pdf"
+           target="_blank"
+           rel="noopener">
+            <span class="pdf-icon">📄</span>
+            <span class="pdf-label">
+                Read the obituary
+                <small>PDF document</small>
+            </span>
+            <span class="pdf-arrow">↗</span>
+        </a>
+    </div>
+</div>
+
+
+<button class="sub-btn">
+    Beata Pokryszko
+    <span style="font-weight: 400; color: #667381;">
+        (1956–2022)
+    </span>
+</button>
+
+<div class="sub-content">
+    <div class="obituary-content">
+        <p>
+            In memory of Beata Pokryszko.
+        </p>
+        <a class="pdf-link"
+           href="pdf/Beata Pokryszko 1956-2022.pdf"
+           target="_blank"
+           rel="noopener">
+            <span class="pdf-icon">📄</span>
+            <span class="pdf-label">
+                Read the obituary
+                <small>PDF document</small>
+            </span>
+            <span class="pdf-arrow">↗</span>
+        </a>
+    </div>
+</div>
+
+
+<button class="sub-btn">
+    Adolf Riedel
+    <span style="font-weight: 400; color: #667381;">
+        (1930–2010)
+    </span>
+</button>
+
+<div class="sub-content">
+    <div class="obituary-content">
+        <p>
+            In memory of Adolf Riedel.
+        </p>
+        <a class="pdf-link"
+           href="pdf/Adolf Riedel 1930-2010.pdf"
+           target="_blank"
+           rel="noopener">
+            <span class="pdf-icon">📄</span>
+            <span class="pdf-label">
+                Read the obituary
+                <small>PDF document</small>
+            </span>
+            <span class="pdf-arrow">↗</span>
+        </a>
+    </div>
+</div>
+
+
+<button class="sub-btn">
+    Andrzej Samek
+    <span style="font-weight: 400; color: #667381;">
+        (1924–2018)
+    </span>
+</button>
+
+<div class="sub-content">
+    <div class="obituary-content">
+        <p>
+            In memory of Andrzej Samek.
+        </p>
+        <a class="pdf-link"
+           href="pdf/Andrzej Samek 1924-2018.pdf"
+           target="_blank"
+           rel="noopener">
+            <span class="pdf-icon">📄</span>
+            <span class="pdf-label">
+                Read the obituary
+                <small>PDF document</small>
+            </span>
+            <span class="pdf-arrow">↗</span>
+        </a>
+    </div>
+</div>
+
+
+<button class="sub-btn">
+    Anna Stanczykowska Piotrowska
+    <span style="font-weight: 400; color: #667381;">
+        (1932–2021)
+    </span>
+</button>
+
+<div class="sub-content">
+    <div class="obituary-content">
+        <p>
+            In memory of Anna Stanczykowska Piotrowska.
+        </p>
+        <a class="pdf-link"
+           href="pdf/Anna Stanczykowska Piotrowska 1932-2021.pdf"
+           target="_blank"
+           rel="noopener">
+            <span class="pdf-icon">📄</span>
+            <span class="pdf-label">
+                Read the obituary
+                <small>PDF document</small>
+            </span>
+            <span class="pdf-arrow">↗</span>
+        </a>
+    </div>
+</div>
+
+
+<button class="sub-btn">
+    Kazimierz Stępczak
+    <span style="font-weight: 400; color: #667381;">
+        (1936–2013)
+    </span>
+</button>
+
+<div class="sub-content">
+    <div class="obituary-content">
+        <p>
+            In memory of Kazimierz Stępczak.
+        </p>
+        <a class="pdf-link"
+           href="pdf/Kazimierz Stępczak 1936-2013.pdf"
+           target="_blank"
+           rel="noopener">
+            <span class="pdf-icon">📄</span>
+            <span class="pdf-label">
+                Read the obituary
+                <small>PDF document</small>
+            </span>
+            <span class="pdf-arrow">↗</span>
+        </a>
+    </div>
+</div>
+
+
+<button class="sub-btn">
+    Małgorzata Strzelec
+    <span style="font-weight: 400; color: #667381;">
+        (1955–2018)
+    </span>
+</button>
+
+<div class="sub-content">
+    <div class="obituary-content">
+        <p>
+            In memory of Małgorzata Strzelec.
+        </p>
+        <a class="pdf-link"
+           href="pdf/Małgorzata Strzelec 1955-2018.pdf"
+           target="_blank"
+           rel="noopener">
+            <span class="pdf-icon">📄</span>
+            <span class="pdf-label">
+                Read the obituary
+                <small>PDF document</small>
+            </span>
+            <span class="pdf-arrow">↗</span>
+        </a>
+    </div>
+</div>
+
+
+<button class="sub-btn">
+    Magdalena Szarowska
+    <span style="font-weight: 400; color: #667381;">
+        (1952–2013)
+    </span>
+</button>
+
+<div class="sub-content">
+    <div class="obituary-content">
+        <p>
+            In memory of Magdalena Szarowska.
+        </p>
+        <a class="pdf-link"
+           href="pdf/Magdalena Szarowska 1952-2013.pdf"
+           target="_blank"
+           rel="noopener">
+            <span class="pdf-icon">📄</span>
+            <span class="pdf-label">
+                Read the obituary
+                <small>PDF document</small>
+            </span>
+            <span class="pdf-arrow">↗</span>
+        </a>
+    </div>
+</div>
+
+
+<button class="sub-btn">
+    Andrzej Wiktor
+    <span style="font-weight: 400; color: #667381;">
+        (1931–2018)
+    </span>
+</button>
+
+<div class="sub-content">
+    <div class="obituary-content">
+        <p>
+            In memory of Andrzej Wiktor.
+        </p>
+        <a class="pdf-link"
+           href="pdf/Andrzej Wiktor 1931-2018.pdf"
+           target="_blank"
+           rel="noopener">
+            <span class="pdf-icon">📄</span>
+            <span class="pdf-label">
+                Read the obituary
+                <small>PDF document</small>
+            </span>
+            <span class="pdf-arrow">↗</span>
+        </a>
+    </div>
 </div>
 
 
 
 
+
+
+
+
+
+
+
+
+
+
+        </div>
+
+    </div>
+
 </div>
-</div>
+
+
+
 </div>
 
 
@@ -2246,6 +3078,50 @@ document.querySelectorAll('.sub-btn').forEach(button => {
 });
 
 </script>
+
+
+<!-- LIGHTBOX -->
+
+<div id="lightbox">
+    <img id="lightbox-img" alt="">
+</div>
+
+<script>
+
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightbox-img');
+
+document.querySelectorAll('.clickable-image').forEach(img => {
+
+    function openLightbox() {
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightbox.style.display = 'flex';
+    }
+
+    img.addEventListener('click', openLightbox);
+
+    img.addEventListener('keydown', event => {
+        if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            openLightbox();
+        }
+    });
+
+});
+
+lightbox.addEventListener('click', () => {
+    lightbox.style.display = 'none';
+});
+
+document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+        lightbox.style.display = 'none';
+    }
+});
+
+</script>
+
 
 </body>
 </html>

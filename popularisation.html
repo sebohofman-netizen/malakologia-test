@@ -953,7 +953,34 @@ footer {
     font-size: 14px;
     font-weight: bold;
 }
+/* Ikona Instagrama */
 
+.instagram-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    border-radius: 6px;
+    color: #ffffff;
+    background: radial-gradient(
+        circle at 25% 95%,
+        #ffdc80 0%,
+        #fcaf45 18%,
+        #f77737 32%,
+        #e1306c 52%,
+        #c13584 70%,
+        #833ab4 88%,
+        #5851db 100%
+    );
+}
+
+.instagram-logo svg {
+    width: 24px;
+    height: 24px;
+    display: block;
+}
 
     </style>
 </head>
@@ -1020,14 +1047,14 @@ footer {
     <li><a href="projects.html">Projects</a></li>
     <li><a href="molluscs-of-poland.html">Molluscs of Poland</a></li>
     <li><a href="gallery.html">Gallery</a></li>
-    <li><a href="linki.html">Linki</a></li>
+    <li><a href="links.html">Links</a></li>
 </ul>
 
 <!-- FACEBOOK -->
 
 <div class="social-links">
 
-    <h3>Find us on Facebook</h3>
+    <h3>Find us on social media</h3>
 
     <a class="social-link"
        href="https://www.facebook.com/profile.php?id=61564634862861"
@@ -1064,7 +1091,35 @@ footer {
         </span>
 
     </a>
+<!-- INSTAGRAM -->
 
+    <a class="social-link"
+       href="https://www.instagram.com/malakologia_pl"
+       target="_blank" rel="noopener">
+
+        <span class="instagram-logo" aria-hidden="true">
+            <svg viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="1.8"
+                 stroke-linecap="round"
+                 stroke-linejoin="round"
+                 focusable="false">
+
+                <rect x="3" y="3" width="18" height="18" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="1"
+                        fill="currentColor" stroke="none"/>
+
+            </svg>
+        </span>
+
+        <span class="social-name">
+            @malakologia_pl
+            <small>Instagram</small>
+        </span>
+
+    </a>
 </div>
 
 </nav>

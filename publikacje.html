@@ -551,8 +551,9 @@ footer {
     border: 1px solid #d7e2ee;
     border-left: 5px solid #3a6ea5;
 
-    height: 60px;              /* stała wysokość */
-    padding: 0 20px;
+    min-height: 60px;
+	height: auto;
+	padding: 8px 20px;
 
     display: flex;
     align-items: center;
@@ -689,13 +690,14 @@ footer {
 .accordion-btn.with-thumb {
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: flex-start;
     gap: 12px;
+    text-align: left;
 }
 
 /* miniaturka */
 .btn-thumb {
-    height: 40px;           /* dopasuj do przycisku */
+    height: 80px;           /* dopasuj do przycisku */
     object-fit: contain;
     width: auto;
     border-radius: 6px;
@@ -825,7 +827,34 @@ footer {
     font-weight: bold;
 }
 
+/* Ikona Instagrama */
 
+.instagram-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    border-radius: 6px;
+    color: #ffffff;
+    background: radial-gradient(
+        circle at 25% 95%,
+        #ffdc80 0%,
+        #fcaf45 18%,
+        #f77737 32%,
+        #e1306c 52%,
+        #c13584 70%,
+        #833ab4 88%,
+        #5851db 100%
+    );
+}
+
+.instagram-logo svg {
+    width: 24px;
+    height: 24px;
+    display: block;
+}
 
     </style>
 </head>
@@ -901,7 +930,7 @@ footer {
 
 <div class="social-links">
 
-    <h3>Znajdź nas na Facebooku</h3>
+    <h3>Znajdź nas w mediach społecznościowych</h3>
 
     <a class="social-link"
        href="https://www.facebook.com/profile.php?id=61564634862861"
@@ -938,7 +967,35 @@ footer {
         </span>
 
     </a>
+<!-- INSTAGRAM -->
 
+    <a class="social-link"
+       href="https://www.instagram.com/malakologia_pl"
+       target="_blank" rel="noopener">
+
+        <span class="instagram-logo" aria-hidden="true">
+            <svg viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="1.8"
+                 stroke-linecap="round"
+                 stroke-linejoin="round"
+                 focusable="false">
+
+                <rect x="3" y="3" width="18" height="18" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="1"
+                        fill="currentColor" stroke="none"/>
+
+            </svg>
+        </span>
+
+        <span class="social-name">
+            @malakologia_pl
+            <small>Instagram</small>
+        </span>
+
+    </a>
 </div>
 
 </nav>
@@ -950,7 +1007,7 @@ footer {
 <h1>Literatura malakologiczna</h1>
 
 <p class="seo-note">
-Na tej stronie znajdują się najciekawsza literatura dotycząca mięczaków.
+Na tej stronie znajdują się najciekawsze propozycje literatury dotyczącej mięczaków.
 </p>
 
 </section>
@@ -959,65 +1016,78 @@ Na tej stronie znajdują się najciekawsza literatura dotycząca mięczaków.
     <div class="accordion">
 
          <button type="button" class="accordion-btn with-thumb">
-
-              <span>
-                  Welter-Schultes, F. 2012. European non-marine molluscs. A guide for species identiﬁcation.
-                  PlanetPoster Editions, Göttingen, Germany.
-              </span>
-
-              <img
+			<img
                   src="grafika/schultes.jpg"
                   alt="Okładka książki European non-marine molluscs. A guide for species identiﬁcation."
                   class="btn-thumb"
                   onclick="openLightbox(this.src); event.stopPropagation();"
               >
-
+              <span>
+                  Welter-Schultes, F. 2012. European non-marine molluscs. A guide for species identiﬁcation.
+                  PlanetPoster Editions, Göttingen, Germany.
+              </span>
         </button>
 
-        <div class="accordion-content">
-
-            <div class="content-box">
-
-                <img
-                    src="grafika/schultes.jpg"
-                    alt="Okładka książki European non-marine molluscs. A guide for species identiﬁcation."
-                    style="display:block; margin:0 auto; width:15%; border-radius:10px;"
-                    loading="lazy"
-                >
-
-            </div>
-
-        </div>
-
-<button type="button" class="accordion-btn with-thumb">
-
-            <span>
-                Wiktor A. 2004. Ślimaki lądowe Polski. Wydawnictwo Mantis, Olsztyn
-            </span>
-
+		<button type="button" class="accordion-btn with-thumb">
             <img
                 src="grafika/wiktor.jpg"
                 alt="Okładka książki Ślimaki lądowe Polski"
                 class="btn-thumb"
                 onclick="openLightbox(this.src); event.stopPropagation();"
             >
-
+            <span>
+                Wiktor A. 2004. Ślimaki lądowe Polski. Wydawnictwo Mantis, Olsztyn
+            </span>
         </button>
 
-        <div class="accordion-content">
+		<button type="button" class="accordion-btn with-thumb">
+            <img
+                src="grafika/piechocki.jpeg"
+                alt="Guide to Freshwater and Marine Mollusca of Poland"
+                class="btn-thumb"
+                onclick="openLightbox(this.src); event.stopPropagation();"
+            >
+            <span>
+                Piechocki A., Wawrzyniak-Wydrowska B. 2016. Guide to Freshwater and Marine Mollusca of Poland. Bogucki Wydawnictwo Naukowe, Poznań
+            </span>
+        </button>
 
-            <div class="content-box">
+		<button type="button" class="accordion-btn with-thumb">
+            <img
+                src="grafika/alexandrowicz.jpg"
+                alt="Okładka książki Analiza malakologiczna - metody badań i interpretacji"
+                class="btn-thumb"
+                onclick="openLightbox(this.src); event.stopPropagation();"
+            >
+            <span>
+                Alexandrowicz W., Alexandrowicz S. 2011. Analiza malakologiczna - metody badań i interpretacji. Polska Akademia Umiejętności, Rozprawy Wydziału Przyrodniczego, Tom 3. Kraków
+            </span>
+        </button>
 
-                <img
-                    src="grafika/wiktor.jpg"
-                    alt="Okładka książki Ślimaki lądowe Polski"
-                    style="display:block; margin:0 auto; width:150px; max-width:100%; border-radius:10px;"
-                    loading="lazy"
-                >
+		<button type="button" class="accordion-btn with-thumb">
+            <img
+                src="grafika/samek1.jpeg"
+                alt="Okładka książki Głowonogi, mięczaki niezwykłe"
+                class="btn-thumb"
+                onclick="openLightbox(this.src); event.stopPropagation();"
+            >
+            <span>
+                Samek A. 2020. Głowonogi, mięczaki niezwykłe. Wydawnictwo AGH, Kraków
+            </span>
+        </button>
 
-            </div>
+        <button type="button" class="accordion-btn with-thumb">
+		            <img
+		                src="grafika/samek2.jpeg"
+		                alt="Okładka książki Ślimaki lądowe Polski"
+		                class="btn-thumb"
+		                onclick="openLightbox(this.src); event.stopPropagation();"
+		            >
+		            <span>
+		                Samek A. 2004. Atlas muszli ślimaków morskich. Wydawnictwo Mantis, Olsztyn
+		            </span>
+        </button>
 
-        </div>
 
 
 
@@ -1025,13 +1095,28 @@ Na tej stronie znajdują się najciekawsza literatura dotycząca mięczaków.
 
 
 
-<button class="accordion-btn with-thumb">
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<button class="accordion-btn with-thumb">
+
+	    <img src="grafika/slimakurier.png"
+	         alt="Ślimakurier – podgląd"
+	         class="btn-thumb"
+         onclick="openLightbox(this.src); event.stopPropagation();">
     <span>Ślimakurier</span>
 
-    <img src="grafika/slimakurier.png"
-         alt="Ślimakurier – podgląd"
-         class="btn-thumb"
-         onclick="openLightbox(this.src); event.stopPropagation();">
+
 </button>
 
     <div class="accordion-content">
@@ -1056,14 +1141,15 @@ Na tej stronie znajdują się najciekawsza literatura dotycząca mięczaków.
 
 
 <button class="accordion-btn with-thumb">
-    <span>Pokryszko B., M., Lesicki A., Maltz T. K. 2014. Malakologia polska – historia, stan obecny, perspektywy (2000–2014). Bogucki Wydawnictwo Naukowe, Poznań</span>
-
     <img src="grafika/malakologiapolska_2.jpg"
          alt="Malakologia polska
 – historia, stan obecny, perspektywy
 (2000–2014)"
          class="btn-thumb"
          onclick="openLightbox(this.src); event.stopPropagation();">
+    <span>Pokryszko B., M., Lesicki A., Maltz T. K. 2014. Malakologia polska – historia, stan obecny, perspektywy (2000–2014). Bogucki Wydawnictwo Naukowe, Poznań</span>
+
+
 </button>
 
     <div class="accordion-content">
@@ -1085,12 +1171,13 @@ Na tej stronie znajdują się najciekawsza literatura dotycząca mięczaków.
 
 
 <button class="accordion-btn with-thumb">
-    <span>Riedel A., Pokryszko B. M. 1999. Malakologia polska - historia, stan obecny, perspektywy (1999). Bogucki Wydawnictwo Naukowe, Poznań</span>
-
     <img src="grafika/malakologiapolska_1.jpg"
          alt="Malakologia polska - historia, stan obecny, perspektywy (1999)"
          class="btn-thumb"
          onclick="openLightbox(this.src); event.stopPropagation();">
+    <span>Riedel A., Pokryszko B. M. 1999. Malakologia polska - historia, stan obecny, perspektywy (1999). Bogucki Wydawnictwo Naukowe, Poznań</span>
+
+
 </button>
 
     <div class="accordion-content">
@@ -1109,7 +1196,7 @@ Na tej stronie znajdują się najciekawsza literatura dotycząca mięczaków.
 </div>
 
 
-
+</div>
 
 
 
@@ -1127,6 +1214,8 @@ Na tej stronie znajdują się najciekawsza literatura dotycząca mięczaków.
 
 
 
+
+
 <script>
 const menuToggle = document.querySelector('.menu-toggle');
 const navMenu = document.querySelector('nav ul');
@@ -1137,8 +1226,8 @@ if (menuToggle && navMenu) {
         menuToggle.setAttribute('aria-expanded', isShown);
     });
 }
-
 </script>
+
 
 
 
@@ -1165,9 +1254,13 @@ if (images.length > 0) {
 
 document.querySelectorAll('.accordion-btn').forEach(button => {
 
-    button.addEventListener('click', () => {
+    const content = button.nextElementSibling;
 
-        const content = button.nextElementSibling;
+    if (!content || !content.classList.contains('accordion-content')) {
+        return;
+    }
+
+    button.addEventListener('click', () => {
 
         if (content.style.display === 'block') {
             content.style.display = 'none';

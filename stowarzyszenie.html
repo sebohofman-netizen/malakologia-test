@@ -763,6 +763,191 @@ footer {
     font-size: 14px;
     font-weight: bold;
 }
+/* Ikona Instagrama */
+
+.instagram-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    border-radius: 6px;
+    color: #ffffff;
+    background: radial-gradient(
+        circle at 25% 95%,
+        #ffdc80 0%,
+        #fcaf45 18%,
+        #f77737 32%,
+        #e1306c 52%,
+        #c13584 70%,
+        #833ab4 88%,
+        #5851db 100%
+    );
+}
+
+.instagram-logo svg {
+    width: 24px;
+    height: 24px;
+    display: block;
+}
+
+/* ========================= */
+/* CZŁONKOWIE HONOROWI */
+/* ========================= */
+
+.honorary-member {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 18px 4px;
+}
+
+.honorary-text {
+    flex: 1;
+    min-width: 0;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #2c3e50;
+    text-align: left;
+}
+
+.honorary-text p {
+    margin: 0 0 12px;
+}
+
+.honorary-photo {
+    width: 200px;
+    max-width: 100%;
+    flex-shrink: 0;
+}
+
+.honorary-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid #d7e2ee;
+    box-sizing: border-box;
+    box-shadow: 0 3px 8px rgba(10,25,50,0.12);
+}
+
+/* Powiększanie zdjęć */
+
+.clickable-image {
+    cursor: zoom-in;
+    transition: transform 0.2s ease;
+}
+
+.clickable-image:hover {
+    transform: scale(1.03);
+}
+
+/* LIGHTBOX */
+
+#lightbox {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    background: rgba(0,0,0,0.85);
+    justify-content: center;
+    align-items: center;
+    cursor: zoom-out;
+}
+
+#lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(255,255,255,0.2);
+}
+
+/* Wersja mobilna */
+
+@media (max-width: 768px) {
+
+    .honorary-member {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .honorary-photo {
+        width: 220px;
+        align-self: center;
+    }
+
+}
+
+/* ========================= */
+/* OBITUARY */
+/* ========================= */
+
+.obituary .sub-btn {
+    background: #eef2f6;
+    border-left: 4px solid #667381;
+}
+
+.obituary .sub-btn:hover {
+    background: #e2e8ee;
+}
+
+.obituary-content {
+    padding: 16px 8px;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #2c3e50;
+}
+
+.obituary-content p {
+    margin: 0 0 12px;
+}
+
+/* Link do pliku PDF */
+
+.pdf-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 16px;
+    background: #f7fafd;
+    border: 1px solid #d7e2ee;
+    border-left: 4px solid #667381;
+    border-radius: 6px;
+    color: #1c2a38;
+    text-decoration: none;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+.pdf-link:hover {
+    background: #eef4fa;
+    transform: translateX(3px);
+    box-shadow: 0 3px 8px rgba(10,25,50,0.08);
+}
+
+.pdf-icon {
+    font-size: 26px;
+    color: #b54040;
+}
+
+.pdf-label {
+    display: flex;
+    flex-direction: column;
+    font-weight: 500;
+}
+
+.pdf-label small {
+    font-size: 11px;
+    font-weight: 400;
+    color: #5f7286;
+}
+
+.pdf-arrow {
+    margin-left: 12px;
+    color: #5f7286;
+}
 
 
     </style>
@@ -839,7 +1024,7 @@ footer {
 
 <div class="social-links">
 
-    <h3>Znajdź nas na Facebooku</h3>
+    <h3>Znajdź nas w mediach społecznościowych</h3>
 
     <a class="social-link"
        href="https://www.facebook.com/profile.php?id=61564634862861"
@@ -876,7 +1061,35 @@ footer {
         </span>
 
     </a>
+ <!-- INSTAGRAM -->
 
+    <a class="social-link"
+       href="https://www.instagram.com/malakologia_pl"
+       target="_blank" rel="noopener">
+
+        <span class="instagram-logo" aria-hidden="true">
+            <svg viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="1.8"
+                 stroke-linecap="round"
+                 stroke-linejoin="round"
+                 focusable="false">
+
+                <rect x="3" y="3" width="18" height="18" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="1"
+                        fill="currentColor" stroke="none"/>
+
+            </svg>
+        </span>
+
+        <span class="social-name">
+            @malakologia_pl
+            <small>Instagram</small>
+        </span>
+
+    </a>
 </div>
 
 </nav>
@@ -1482,81 +1695,671 @@ organizacji. Kliknij wybraną sekcję, aby wyświetlić szczegóły.
 
 
 
-    <button class="accordion-btn">
-        🏅Członkowie honorowi
-    </button>
-    <div class="accordion-content">
-<div class="content-box">
+<button class="accordion-btn">
+    🏅 Członkowie honorowi
+</button>
 
-<h2>Członkowie honorowi</h2>
+<div class="accordion-content">
+    <div class="content-box">
 
-  <div class="sub-accordion">
+
+        <div class="sub-accordion">
+
+
+
             <button class="sub-btn">
-                Pierwsza sekcja
+                Dr hab. Ewa Stworzewicz, prof. ISEZ PAN
             </button>
+
             <div class="sub-content">
-                <p>Treść pierwszej sekcji.</p>
+
+                <div class="honorary-member">
+
+                    <div class="honorary-text">
+
+                        <p>
+                        Obszar zainteresowań Pani Profesor Stworzewicz
+                        to ślimaki subfosylne znajdowane w formach
+                        krasowych, martwicach wapiennych, kredach
+                        jeziornych. Przez wiele lat była też członkiem
+                        Redakcji <i>Folia Malacologica</i>, przyczyniając
+                        się do rozwoju czasopisma i ugruntowania jego
+                        pozycji w świecie naukowym.
+                        </p>
+
+                        <p>
+                        Uroczystość odbyła się wśród zbiorów
+                        paleontologicznych w Centrum Edukacji
+                        Przyrodniczej Uniwersytetu Jagiellońskiego.
+                        Laudację na cześć Beneficjentki przygotował
+                        i wygłosił Prof. dr hab. Witold Paweł
+                        Alexandrowicz.
+                        </p>
+
+                    </div>
+
+                    <div class="honorary-photo">
+
+                        <img src="photo/Ewa Stworzewicz.jpg"
+                             alt="Ewa Stworzewicz"
+                             title="Ewa Stworzewicz"
+                             class="clickable-image"
+                             loading="lazy"
+                             tabindex="0"
+                             role="button">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+
+            <button class="sub-btn">
+                Profesor Robert A. D. Cameron
+            </button>
+
+            <div class="sub-content">
+
+                <div class="honorary-member">
+
+                    <div class="honorary-text">
+
+                        <p>
+                        Podczas
+                        XXXIX Krajowego Seminarium Malakologicznego,
+                        które miało miejsce w Krobi 7-10 maja 2025 roku,
+                        odbyło się uroczyste nadanie
+                        <strong>Panu Profesorowi Robertowi A. D. Cameronowi</strong>
+                        godności Członka Honorowego Stowarzyszenia
+                        Malakologów Polskich w dowód uznania Jego
+                        doniosłych osiągnięć w światowej malakologii,
+                        jej popularyzacji oraz działalności na rzecz
+                        Stowarzyszenia.
+                        </p>
+
+                        <p>
+                        Laudację na cześć Beneficjenta przygotowała
+                        i wygłosiła dr hab. Małgorzata Ożgo, prof. UKW.
+                        Pan <strong>Profesor Robert Cameron</strong> otrzymał grawerton
+                        wraz z dyplomem oraz życzenia i ciepłe słowa
+                        wdzięczności za nieocenione zaangażowanie,
+                        a szczególnie za niezastąpioną pracę na rzecz
+                        czasopisma <i>Folia Malacologica</i>.
+                        </p>
+
+                    </div>
+
+                    <div class="honorary-photo">
+
+                        <img src="photo/cameron.jpg"
+                             alt="Robert A. D. Cameron"
+                             title="Kliknij, aby powiększyć zdjęcie"
+                             class="clickable-image"
+                             loading="lazy"
+                             tabindex="0"
+                             role="button">
+
+                    </div>
+
+                </div>
+</div>
+
+
+
+                        <button class="sub-btn">
+			                Dr hab. Andrzej Lesicki, prof. UAM
+			            </button>
+
+			            <div class="sub-content">
+
+			                <div class="honorary-member">
+
+			                    <div class="honorary-text">
+								<p>
+			                       Podczas XXXVIII Krajowego Seminarium Malakologicznego, które miało miejsce w Siedlcach 22-25 maja 2024
+			                       roku, odbyło się uroczyste nadanie Panu <strong>Profesorowi Andrzejowi Lesickiemu</strong> (UAM) godności C
+			                       złonka Honorowego Stowarzyszenia Malakologów Polskich w dowód uznania Jego osiągnięć na polu
+			                       malakologii i jej popularyzacji oraz wieloletniej działalności na rzecz Stowarzyszenia.
+								   </p>
+								   <p>
+								Laudację na cześć Beneficjenta, przygotowaną przez profesor Ewę Stworzewicz, odczytał prezes
+								Stowarzyszenia, profesor Marcin Szymanek. Pan Profesor Andrzej Lesicki otrzymał grawerton
+								wraz z dyplomem oraz życzenia i ciepłe słowa wdzięczności za nieocenione zaangażowanie i
+								wieloletnią pracę w Zarządzie SMP, a szczególnie za redagowanie czasopisma Folia Malacologica.
+								</p>
+
+			                    </div>
+
+			                    <div class="honorary-photo">
+
+			                        <img src="photo/alesicki.jpg"
+			                             alt="Andrzej Lesicki"
+			                             title="Andrzej Lesicki"
+			                             class="clickable-image"
+			                             loading="lazy"
+			                             tabindex="0"
+			                             role="button">
+
+			                    </div>
+			                </div>
             </div>
 
             <button class="sub-btn">
-                Druga sekcja
+                Prof. dr hab. Beata Pokryszko
             </button>
 
             <div class="sub-content">
-                <p>Treść drugiej sekcji.</p>
-			</div>
+
+                <div class="honorary-member">
+
+                    <div class="honorary-text">
+
+<p>
+Podczas XXXV Krajowego Seminarium Malakologicznego, które miało miejsce w Szczecinie 15-17 maja 2019 roku
+Pani <strong>Profesor Beata Pokryszko</strong> otrzymała godność Członka Honorowego Stowarzyszenia Malakologów Polskich
+w dowód uznania osiągnięć na polu malakologii i jej popularyzacji oraz wieloletniej działalności na forum Stowarzyszenia.
+</p>
+<p>
+Laudację na cześć Beneficjentki odczytał profesor Andrzej Lesicki, a stosowne atrybuty – grawerton wraz z
+dyplomem wręczyła prezes Stowarzyszenia prof. Elżbieta Żbikowska. Życzeniom i ciepłym słowom
+wdzięczności i uznania dla działalności Pani Profesor Beaty Pokryszko na polu malakologii oraz nieocenionego
+zaangażowania w działalność Stowarzyszenia nie było końca.</p>
+                    </div>
+
+                    <div class="honorary-photo">
+
+                        <img src="photo/bpokryszko.jpg"
+                             alt="Beata Pokryszko"
+                             title="Beata Pokryszko"
+                             class="clickable-image"
+                             loading="lazy"
+                             tabindex="0"
+                             role="button">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+
+
+
+
+
+
+            </div>
+
+        </div>
+
+    </div>
 </div>
 
 
 
 
-</div>
-</div>
 
 
 
 
 
 
-
-
-
-
-    <button class="accordion-btn">
+<button class="accordion-btn">
     <span style="filter: grayscale(100%) brightness(0);">🎗️</span>
-        Obituary
-    </button>
+    Obituary
+</button>
 
-    <div class="accordion-content">
+<div class="accordion-content">
 
-<div class="content-box">
+    <div class="content-box">
 
-<h2>Obituary</h2>
-  <div class="sub-accordion">
+        <div class="sub-accordion obituary">
 
             <button class="sub-btn">
-                Pierwsza sekcja
-            </button>
-            <div class="sub-content">
-                <p>Treść pierwszej sekcji.</p>
+			    Stefan Witold Alexandrowicz
+			    <span style="font-weight: 400; color: #667381;">
+			        (1930–2024)
+			    </span>
+			</button>
+			             <div class="sub-content">
+			                <div class="obituary-content">
+			                    <p>
+			                    Wspomnienie poświęcone pamięci Stefana Witolda Alexandrowicza.
+			                    </p>
+			                    <a class="pdf-link"
+			                       href="pdf/Stefan Witold Alexandrowicz 1930-2024.pdf"
+			                       target="_blank"
+			                       rel="noopener">
+			                        <span class="pdf-icon">📄</span>
+			                        <span class="pdf-label">
+			                            Przeczytaj wspomnienie
+			                            <small>Dokument PDF</small>
+			                        </span>
+			                        <span class="pdf-arrow">↗</span>
+			                    </a>
+			                </div>
             </div>
 
             <button class="sub-btn">
-                Druga sekcja
-            </button>
+			    Arnold Drozdowski
+			    <span style="font-weight: 400; color: #667381;">
+			        (1924–2014)
+			    </span>
+			</button>
+			             <div class="sub-content">
+			                <div class="obituary-content">
+			                    <p>
+			                    Wspomnienie poświęcone pamięci Arnolda Drozdowskiego.
+			                    </p>
+			                    <a class="pdf-link"
+			                       href="pdf/Arnold Drozdowski 1924-2014.pdf"
+			                       target="_blank"
+			                       rel="noopener">
+			                        <span class="pdf-icon">📄</span>
+			                        <span class="pdf-label">
+			                            Przeczytaj wspomnienie
+			                            <small>Dokument PDF</small>
+			                        </span>
+			                        <span class="pdf-arrow">↗</span>
+			                    </a>
+			                </div>
+            </div>
 
-            <div class="sub-content">
-                <p>Treść drugiej sekcji.</p>
-			</div>
+            <button class="sub-btn">
+			    Anna Dyduch-Falniowska
+			    <span style="font-weight: 400; color: #667381;">
+			        (1953–2002)
+			    </span>
+			</button>
+			             <div class="sub-content">
+			                <div class="obituary-content">
+			                    <p>
+			                    Wspomnienie poświęcone pamięci Anny Dyduch-Falniowskiej.
+			                    </p>
+			                    <a class="pdf-link"
+			                       href="pdf/Anna Dyduch-Falniowska 1953-2002.pdf"
+			                       target="_blank"
+			                       rel="noopener">
+			                        <span class="pdf-icon">📄</span>
+			                        <span class="pdf-label">
+			                            Przeczytaj wspomnienie
+			                            <small>Dokument PDF</small>
+			                        </span>
+			                        <span class="pdf-arrow">↗</span>
+			                    </a>
+			                </div>
+            </div>
+
+            <button class="sub-btn">
+			    Mirosław Grużewski
+			    <span style="font-weight: 400; color: #667381;">
+			        (1964–2007)
+			    </span>
+			</button>
+			             <div class="sub-content">
+			                <div class="obituary-content">
+			                    <p>
+			                    Wspomnienie poświęcone pamięci Mirosława Grużewskiego.
+			                    </p>
+			                    <a class="pdf-link"
+			                       href="pdf/Mirosław Grużewski 1964-2007.pdf"
+			                       target="_blank"
+			                       rel="noopener">
+			                        <span class="pdf-icon">📄</span>
+			                        <span class="pdf-label">
+			                            Przeczytaj wspomnienie
+			                            <small>Dokument PDF</small>
+			                        </span>
+			                        <span class="pdf-arrow">↗</span>
+			                    </a>
+			                </div>
+            </div>
+
+            <button class="sub-btn">
+			    Maria Jackiewicz
+			    <span style="font-weight: 400; color: #667381;">
+			        (1920–2018)
+			    </span>
+			</button>
+			             <div class="sub-content">
+			                <div class="obituary-content">
+			                    <p>
+			                    Wspomnienie poświęcone pamięci Marii Jackiewicz.
+			                    </p>
+			                    <a class="pdf-link"
+			                       href="pdf/Maria Jackiewicz 1920-2018.pdf"
+			                       target="_blank"
+			                       rel="noopener">
+			                        <span class="pdf-icon">📄</span>
+			                        <span class="pdf-label">
+			                            Przeczytaj wspomnienie
+			                            <small>Dokument PDF</small>
+			                        </span>
+			                        <span class="pdf-arrow">↗</span>
+			                    </a>
+			                </div>
+            </div>
+
+            <button class="sub-btn">
+			    Jerzy Kaczmarek
+			    <span style="font-weight: 400; color: #667381;">
+			        (1940–2022)
+			    </span>
+			</button>
+			             <div class="sub-content">
+			                <div class="obituary-content">
+			                    <p>
+			                    Wspomnienie poświęcone pamięci Jerzego Kaczmarka.
+			                    </p>
+			                    <a class="pdf-link"
+			                       href="pdf/Jerzy Kaczmarek 1940-2022.pdf"
+			                       target="_blank"
+			                       rel="noopener">
+			                        <span class="pdf-icon">📄</span>
+			                        <span class="pdf-label">
+			                            Przeczytaj wspomnienie
+			                            <small>Dokument PDF</small>
+			                        </span>
+			                        <span class="pdf-arrow">↗</span>
+			                    </a>
+			                </div>
+            </div>
+
+            <button class="sub-btn">
+			    Elżbieta Koralewska Batura
+			    <span style="font-weight: 400; color: #667381;">
+			        (1949–2008)
+			    </span>
+			</button>
+			             <div class="sub-content">
+			                <div class="obituary-content">
+			                    <p>
+			                    Wspomnienie poświęcone pamięci Elżbiety Koralewskiej Batury.
+			                    </p>
+			                    <a class="pdf-link"
+			                       href="pdf/Elzbieta Koralewska Batura 1949-2008.pdf"
+			                       target="_blank"
+			                       rel="noopener">
+			                        <span class="pdf-icon">📄</span>
+			                        <span class="pdf-label">
+			                            Przeczytaj wspomnienie
+			                            <small>Dokument PDF</small>
+			                        </span>
+			                        <span class="pdf-arrow">↗</span>
+			                    </a>
+			                </div>
+            </div>
+
+<button class="sub-btn">
+    Andrzej Łysak
+    <span style="font-weight: 400; color: #667381;">
+        (1932–2015)
+    </span>
+</button>
+             <div class="sub-content">
+                <div class="obituary-content">
+                    <p>
+                    Wspomnienie poświęcone pamięci Andrzeja Łysaka.
+                    </p>
+                    <a class="pdf-link"
+                       href="pdf/Andrzej Łysak 1932-2015.pdf"
+                       target="_blank"
+                       rel="noopener">
+                        <span class="pdf-icon">📄</span>
+                        <span class="pdf-label">
+                            Przeczytaj wspomnienie
+                            <small>Dokument PDF</small>
+                        </span>
+                        <span class="pdf-arrow">↗</span>
+                    </a>
+                </div>
+            </div>
+
+<button class="sub-btn">
+    Stanisław Myzyk
+    <span style="font-weight: 400; color: #667381;">
+        (1956–2026)
+    </span>
+</button>
+             <div class="sub-content">
+                <div class="obituary-content">
+                    <p>
+                    Wspomnienie poświęcone pamięci Stanisława Myzyka.
+                    </p>
+                    <a class="pdf-link"
+                       href="pdf/Stanislaw Myzyk 1956-2026.pdf"
+                       target="_blank"
+                       rel="noopener">
+                        <span class="pdf-icon">📄</span>
+                        <span class="pdf-label">
+                            Przeczytaj wspomnienie
+                            <small>Dokument PDF</small>
+                        </span>
+                        <span class="pdf-arrow">↗</span>
+                    </a>
+                </div>
+            </div>
+
+<button class="sub-btn">
+    Beata Pokryszko
+    <span style="font-weight: 400; color: #667381;">
+        (1956–2022)
+    </span>
+</button>
+             <div class="sub-content">
+                <div class="obituary-content">
+                    <p>
+                    Wspomnienie poświęcone pamięci Beaty Pokryszko.
+                    </p>
+                    <a class="pdf-link"
+                       href="pdf/Beata Pokryszko 1956-2022.pdf"
+                       target="_blank"
+                       rel="noopener">
+                        <span class="pdf-icon">📄</span>
+                        <span class="pdf-label">
+                            Przeczytaj wspomnienie
+                            <small>Dokument PDF</small>
+                        </span>
+                        <span class="pdf-arrow">↗</span>
+                    </a>
+                </div>
+            </div>
+
+<button class="sub-btn">
+    Adolf Riedel
+    <span style="font-weight: 400; color: #667381;">
+        (1930–2010)
+    </span>
+</button>
+             <div class="sub-content">
+                <div class="obituary-content">
+                    <p>
+                    Wspomnienie poświęcone pamięci Adolfa Riedela.
+                    </p>
+                    <a class="pdf-link"
+                       href="pdf/Adolf Riedel 1930-2010.pdf"
+                       target="_blank"
+                       rel="noopener">
+                        <span class="pdf-icon">📄</span>
+                        <span class="pdf-label">
+                            Przeczytaj wspomnienie
+                            <small>Dokument PDF</small>
+                        </span>
+                        <span class="pdf-arrow">↗</span>
+                    </a>
+                </div>
+            </div>
+
+            <button class="sub-btn">
+			    Andrzej Samek
+			    <span style="font-weight: 400; color: #667381;">
+			        (1924–2018)
+			    </span>
+			</button>
+			             <div class="sub-content">
+			                <div class="obituary-content">
+			                    <p>
+			                    Wspomnienie poświęcone pamięci Andrzeja Sameka.
+			                    </p>
+			                    <a class="pdf-link"
+			                       href="pdf/Andrzej Samek 1924-2018.pdf"
+			                       target="_blank"
+			                       rel="noopener">
+			                        <span class="pdf-icon">📄</span>
+			                        <span class="pdf-label">
+			                            Przeczytaj wspomnienie
+			                            <small>Dokument PDF</small>
+			                        </span>
+			                        <span class="pdf-arrow">↗</span>
+			                    </a>
+			                </div>
+            </div>
+
+            <button class="sub-btn">
+			    Anna Stanczykowska Piotrowska
+			    <span style="font-weight: 400; color: #667381;">
+			        (1932–2021)
+			    </span>
+			</button>
+			             <div class="sub-content">
+			                <div class="obituary-content">
+			                    <p>
+			                    Wspomnienie poświęcone pamięci Anny Stanczykowskiej Piotrowskiej.
+			                    </p>
+			                    <a class="pdf-link"
+			                       href="pdf/Anna Stanczykowska Piotrowska 1932-2021.pdf"
+			                       target="_blank"
+			                       rel="noopener">
+			                        <span class="pdf-icon">📄</span>
+			                        <span class="pdf-label">
+			                            Przeczytaj wspomnienie
+			                            <small>Dokument PDF</small>
+			                        </span>
+			                        <span class="pdf-arrow">↗</span>
+			                    </a>
+			                </div>
+            </div>
+
+            <button class="sub-btn">
+			    Kazimierz Stępczak
+			    <span style="font-weight: 400; color: #667381;">
+			        (1936–2013)
+			    </span>
+			</button>
+			             <div class="sub-content">
+			                <div class="obituary-content">
+			                    <p>
+			                    Wspomnienie poświęcone pamięci Kazimierza Stępczaka.
+			                    </p>
+			                    <a class="pdf-link"
+			                       href="pdf/Kazimierz Stępczak 1936-2013.pdf"
+			                       target="_blank"
+			                       rel="noopener">
+			                        <span class="pdf-icon">📄</span>
+			                        <span class="pdf-label">
+			                            Przeczytaj wspomnienie
+			                            <small>Dokument PDF</small>
+			                        </span>
+			                        <span class="pdf-arrow">↗</span>
+			                    </a>
+			                </div>
+            </div>
+
+            <button class="sub-btn">
+			    Małgorzata Strzelec
+			    <span style="font-weight: 400; color: #667381;">
+			        (1955–2018)
+			    </span>
+			</button>
+			             <div class="sub-content">
+			                <div class="obituary-content">
+			                    <p>
+			                    Wspomnienie poświęcone pamięci Małgorzaty Strzelec.
+			                    </p>
+			                    <a class="pdf-link"
+			                       href="pdf/Małgorzata Strzelec 1955-2018.pdf"
+			                       target="_blank"
+			                       rel="noopener">
+			                        <span class="pdf-icon">📄</span>
+			                        <span class="pdf-label">
+			                            Przeczytaj wspomnienie
+			                            <small>Dokument PDF</small>
+			                        </span>
+			                        <span class="pdf-arrow">↗</span>
+			                    </a>
+			                </div>
+            </div>
+
+            <button class="sub-btn">
+			    Magdalena Szarowska
+			    <span style="font-weight: 400; color: #667381;">
+			        (1952–2013)
+			    </span>
+			</button>
+			             <div class="sub-content">
+			                <div class="obituary-content">
+			                    <p>
+			                    Wspomnienie poświęcone pamięci Magdaleny Szarowskiej.
+			                    </p>
+			                    <a class="pdf-link"
+			                       href="pdf/Magdalena Szarowska 1952-2013.pdf"
+			                       target="_blank"
+			                       rel="noopener">
+			                        <span class="pdf-icon">📄</span>
+			                        <span class="pdf-label">
+			                            Przeczytaj wspomnienie
+			                            <small>Dokument PDF</small>
+			                        </span>
+			                        <span class="pdf-arrow">↗</span>
+			                    </a>
+			                </div>
+            </div>
+
+<button class="sub-btn">
+    Andrzej Wiktor
+    <span style="font-weight: 400; color: #667381;">
+        (1931–2018)
+    </span>
+</button>
+             <div class="sub-content">
+                <div class="obituary-content">
+                    <p>
+                    Wspomnienie poświęcone pamięci Andrzeja Wiktora.
+                    </p>
+                    <a class="pdf-link"
+                       href="pdf/Andrzej Wiktor 1931-2018.pdf"
+                       target="_blank"
+                       rel="noopener">
+                        <span class="pdf-icon">📄</span>
+                        <span class="pdf-label">
+                            Przeczytaj wspomnienie
+                            <small>Dokument PDF</small>
+                        </span>
+                        <span class="pdf-arrow">↗</span>
+                    </a>
+                </div>
+            </div>
+
+
+
+
+
+
+
+
+
+
+        </div>
+
+    </div>
+
 </div>
 
-
-
-
-
-
-</div>
-</div>
 
 
 
@@ -1661,7 +2464,47 @@ document.querySelectorAll('.sub-btn').forEach(button => {
 
 </script>
 
+<!-- LIGHTBOX -->
 
+<div id="lightbox">
+    <img id="lightbox-img" alt="">
+</div>
+
+<script>
+
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightbox-img');
+
+document.querySelectorAll('.clickable-image').forEach(img => {
+
+    function openLightbox() {
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightbox.style.display = 'flex';
+    }
+
+    img.addEventListener('click', openLightbox);
+
+    img.addEventListener('keydown', event => {
+        if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            openLightbox();
+        }
+    });
+
+});
+
+lightbox.addEventListener('click', () => {
+    lightbox.style.display = 'none';
+});
+
+document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+        lightbox.style.display = 'none';
+    }
+});
+
+</script>
 
 </body>
 </html>
